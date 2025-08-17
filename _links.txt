@@ -1,0 +1,3 @@
+https://en.wikipedia.org/wiki/TIBCO_Software
+https://www.bbc.com/news/technology
+https://docs.python.org/3/
